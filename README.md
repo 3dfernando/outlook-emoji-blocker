@@ -4,31 +4,10 @@
 
 # Outlook Emoji Reaction Blocker
 
-A Chrome extension that removes the emoji reaction button from Outlook Web — the one that sits right next to the Reply button and has ruined more than a few professional email threads.
+Picture this: You're going about your day, reading e-mails. You got an important e-mail from an important person and you're about to click on reply. While you're directing your mouse pointer towards the reply button, it hovers on the emoji menu which is right next to it. The menu opens ~200ms later, but by then your brain already sent the signal to your finger to click on the reply button. The menu opens in that meantime, showing emoji buttons that now sit on top of the reply button. Since you can't avoid clicking anymore, you now watch the 😂 emoji button being clicked, helplessly. Now you just sent some random emoji to some very important person (boss, program officer, colleague). And it can't even be undone. How can Microsoft suck so hard at UX design??
 
-## The Problem
+This is a Chrome extension that removes the emoji reaction button from Outlook Web to eliminate this pain.
 
-Microsoft Outlook Web shows a floating emoji reaction button when you hover over an email. It opens a picker with reactions like 👍 ❤️ 😂. The problem: it sits **right next to the Reply button**. If your mouse passes over it on the way to clicking Reply, the picker opens — and if you're not paying attention, you send an accidental emoji reaction to your boss, a client, or your entire team.
-
-This extension makes that button disappear entirely.
-
-## Features
-
-- Hides the Reactions button using both CSS injection and DOM removal (belt-and-suspenders)
-- Works on both the legacy Outlook Web UI and the newer Fluent UI (`outlook.cloud.microsoft`)
-- Monitors dynamically rendered content — the button is removed even when it only appears on hover
-- Future-proofed with `aria-label` substring matching, so it survives Microsoft's class name reshuffles
-- Zero permissions required — no access to your email content, no network requests, no data collection
-
-## Supported URLs
-
-| Domain | Status |
-|---|---|
-| `outlook.cloud.microsoft` | ✅ Confirmed working |
-| `outlook.office.com` | ✅ Supported |
-| `outlook.office365.com` | ✅ Supported |
-| `outlook.live.com` | ✅ Supported |
-| `*.outlook.com` | ✅ Supported |
 
 ## Installation
 
