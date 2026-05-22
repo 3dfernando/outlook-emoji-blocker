@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Outlook Emoji Blocker</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&display=swap');
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'IBM Plex Mono', monospace;
+      background: #0f0f0f;
+      color: #e8e8e8;
+      width: 280px;
+      padding: 20px;
+    }
+
+    .header {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+
+    .shield {
+      width: 32px;
+      height: 32px;
+      background: #1aff8c;
+      border-radius: 4px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 16px;
+      flex-shrink: 0;
+    }
+
+    h1 {
+      font-size: 11px;
+      font-weight: 600;
+      color: #1aff8c;
+      line-height: 1.3;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+    }
+
+    .status-box {
+      background: #1a1a1a;
+      border: 1px solid #2a2a2a;
+      border-radius: 6px;
+      padding: 14px;
+      margin-bottom: 14px;
+    }
+
+    .status-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 11px;
+    }
+
+    .status-label { color: #888; }
+
+    .status-badge {
+      background: #1aff8c22;
+      color: #1aff8c;
+      border: 1px solid #1aff8c44;
+      padding: 2px 8px;
+      border-radius: 3px;
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+    }
+
+    .divider {
+      height: 1px;
+      background: #2a2a2a;
+      margin: 10px 0;
+    }
+
+    .desc {
+      font-size: 10px;
+      color: #666;
+      line-height: 1.6;
+    }
+
+    .desc strong { color: #aaa; }
+
+    .footer {
+      margin-top: 14px;
+      font-size: 9px;
+      color: #444;
+      text-align: center;
+      letter-spacing: 0.06em;
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <div class="shield">🚫</div>
+    <h1>Outlook Emoji<br>Reaction Blocker</h1>
+  </div>
+
+  <div class="status-box">
+    <div class="status-row">
+      <span class="status-label">Status</span>
+      <span class="status-badge">ACTIVE</span>
+    </div>
+    <div class="divider"></div>
+    <p class="desc">
+      The <strong>emoji reaction button</strong> is being hidden on all Outlook Web pages.
+      Your <strong>Reply button</strong> is now safe to click without accidental emoji sends.
+    </p>
+  </div>
+
+  <p class="footer">Works on outlook.live.com · outlook.office.com · office365.com</p>
+</body>
+</html>
